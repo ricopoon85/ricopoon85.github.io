@@ -17,8 +17,6 @@
       --accent: #1f4e79;
       --accent-soft: #e8f0f8;
       --tag: #eef1f4;
-      --notice: #fff4d6;
-      --notice-text: #5c4400;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -30,8 +28,6 @@
         --accent: #79b8ff;
         --accent-soft: #1b2a3a;
         --tag: #21262d;
-        --notice: #332b17;
-        --notice-text: #f0d98c;
       }
     }
     * { box-sizing: border-box; }
@@ -55,13 +51,6 @@
       border: 1px solid var(--line);
     }
     .skip-link:focus { top: 8px; }
-    .template-note {
-      padding: 7px 16px;
-      background: var(--notice);
-      color: var(--notice-text);
-      text-align: center;
-      font-size: 13px;
-    }
     nav {
       position: sticky;
       top: 0;
@@ -130,7 +119,6 @@
     .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
     .tags span { padding: 2px 8px; border-radius: 4px; background: var(--tag); color: var(--muted); font-size: 12px; }
     .card .links { display: flex; gap: 14px; margin-top: auto; padding-top: 6px; font-size: 14px; }
-    .placeholder { padding: 0 4px; border-radius: 3px; background: var(--notice); color: var(--notice-text); }
     .skills { display: grid; grid-template-columns: 140px 1fr; gap: 6px 16px; margin: 0; }
     .skills dt { font-weight: 600; }
     .skills dd { margin: 0; }
@@ -152,7 +140,6 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="template-note">Template: replace each <span class="placeholder">[bracketed item]</span> with your own details, then remove this note.</div>
   <nav aria-label="Main navigation">
     <div class="wrap">
       <a class="brand" href="#top">Rico</a>
@@ -194,7 +181,6 @@
           <a class="btn" href="#projects">View projects</a>
           <a class="btn" href="#contact">Contact</a>
         </div>
-        <p><small>To add a résumé button, upload your PDF and link it here (for example, <code>resume.pdf</code>).</small></p>
       </section>
 
       <section id="projects" aria-labelledby="projects-title">
@@ -233,6 +219,6 @@
       </section>
     </main>
   </div>
-  <footer>Built with GitHub Pages · Last updated [Month Year]</footer>
+  <footer>Built with GitHub Pages</footer>
 </body>
 </html>
